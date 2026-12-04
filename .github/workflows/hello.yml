@@ -1,3 +1,4 @@
+
 name: Hello Workflow
 
 on:
@@ -6,33 +7,30 @@ on:
       - main
 
 jobs:
-   greet:
+  greet:
     runs-on: ubuntu-latest
 
     steps:
-     # Checkout repository
+      # Step 1: Checkout repository
       - name: Checkout code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
-    # printing greeting
+      # Step 2: Print greeting
       - name: Print greeting
-        run: echo "Hello from Github Actions!"
-      
-    # print current date and time
-      - name: show date and time
+        run: echo "Hello from GitHub Actions!"
+
+      # Step 3: Print current date and time
+      - name: Show date and time
         run: date
-      
-    # print branch name
-      - name: show branch name
+
+      # Step 4: Print branch name
+      - name: Show branch name
         run: echo "Branch: $GITHUB_REF_NAME"
 
-    # List repository files
+      # Step 5: List repository files
       - name: List repository files
         run: ls -la
 
-    # print operating system
-      - name: show operating system
+      # Step 6: Print operating system
+      - name: Show operating system
         run: echo "Runner OS: $RUNNER_OS"
-         
-
-
