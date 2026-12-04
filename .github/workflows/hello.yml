@@ -20,7 +20,7 @@ jobs:
       
     # print current date and time
       - name: show date and time
-        run : date
+        run: date
       
     # print branch name
       - name: show branch name
