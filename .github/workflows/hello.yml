@@ -10,11 +10,29 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+     # Checkout repository
       - name: Checkout code
         uses: actions/checkout@v7
 
+    # printing greeting
       - name: Print greeting
         run: echo "Hello from Github Actions!"
+      
+    # print current date and time
+      - name: show date and time
+        run : date
+      
+    # print branch name
+      - name: show branch name
+        run: echo "Branch: $GITHUB_REF_NAME"
+
+    # List repository files
+      - name: List repository files
+        run: ls -la
+
+    # print operating system
+      - name: show operating system
+        run: echo "Runner OS: $RUNNER_OS"
          
 
 
